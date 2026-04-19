@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+table {
+  width: 90%;
+  margin: auto;
+  margin-top: 30px;
+  border-collapse: collapse;
+}
+table .caption {
+  background-color: aquamarine;
+  border: 2px solid black;
+  height: 40px;
+}
+.caption a {
+  color: black;
+  font-size: 30px;
+  text-decoration: none;
+  margin: auto;
+}
+thead tr:first-child {
+  background-color: antiquewhite;
+}
+thead tr:last-child {
+  background-color: aqua;
+}
+tbody {
+  background-color: #eee;
+}
+td,
+th {
+  border: 1px solid black;
+  padding: 10px 20px;
+}
